@@ -1,0 +1,22 @@
+[Unit]
+Description=OpenClaw Keybase bridge (%i)
+After=network.target
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=2
+
+# IMPORTANT: Keybase CLI cannot run as root.
+User=%u
+
+# Update this path if your plugin is installed elsewhere.
+ExecStart=/usr/bin/env node %h/.openclaw/extensions/keybase/bridge/keybase-bridge.js --account %i
+
+# Optional overrides:
+# Environment=KEYBASE_CLI_PATH=keybase
+# Environment=OPENCLAW_KEYBASE_ACCOUNT_ID=%i
+
+[Install]
+WantedBy=default.target
+

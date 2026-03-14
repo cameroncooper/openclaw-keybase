@@ -1,0 +1,35 @@
+{
+  "name": "@cameroncooper/openclaw-keybase",
+  "version": "2026.2.21",
+  "description": "OpenClaw Keybase channel plugin",
+  "type": "module",
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "keybase",
+      "label": "Keybase",
+      "selectionLabel": "Keybase (CLI)",
+      "docsPath": "/channels/keybase",
+      "docsLabel": "keybase",
+      "blurb": "Keybase chat via keybase chat api/api-listen.",
+      "aliases": [
+        "kb"
+      ],
+      "order": 86,
+      "quickstartAllowFrom": true
+    },
+    "install": {
+      "npmSpec": "@cameroncooper/openclaw-keybase",
+      "localPath": "extensions/keybase",
+      "defaultChoice": "npm"
+    }
+  },
+  "dependencies": {
+    "openclaw": "^2026.3.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
